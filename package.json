@@ -1,0 +1,15 @@
+{
+  "name": "desktop",
+  "version": "1.0.0",
+  "description": "none",
+  "license": "ISC",
+  "author": "me",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "console.log(\"Hello\")"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
